@@ -14,4 +14,4 @@ Klipper / Happy Hare / ERCF 配置与调校备份（210 三叉戟 + 194 Ender 4.
 ## 约定
 
 - 改 Klipper 配置前后需本地 + 远端双备份；同步只用 `printer.cfg` + `printing.cfg`。
-- 真实改机操作（运动类 G-code、SAVE_CONFIG、FIRMWARE_RESTART 等）按项目禁区约定执行。# voron-config-backup
+- 真实改机操作（运动类 G-code、SAVE_CONFIG、FIRMWARE_RESTART 等）按项目禁区约定执行。
